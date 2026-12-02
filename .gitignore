@@ -1,0 +1,35 @@
+# Environment variables & secrets (NUNCA suba senhas ou chaves de API)
+.env
+.env.*
+*.pem
+*.key
+
+# Local databases & dumps
+*.sql.gz
+*.dump
+*.sqlite
+*.db
+*.duckdb
+*.duckdb.wal
+
+# Raw & large data files (mantenha apenas amostras leves se necessário)
+data/raw/
+*.csv
+*.parquet
+*.xlsx
+*.json
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
